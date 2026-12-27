@@ -28,7 +28,7 @@ export default function Invoice() {
     const pdfHeight = (imgProperties.height * pdfWidth) / imgProperties.width;
 
     pdf.addImage(data, "PNG", 0, 0, pdfWidth, pdfHeight);
-    pdf.save("examplepdf.pdf");
+    pdf.save("invoice.pdf");
   };
 
   return (
